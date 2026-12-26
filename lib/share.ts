@@ -8,7 +8,7 @@ export async function shareWishlist(
 ) {
   const url = `${window.location.origin}/wishlist/${wishlist.slug}`;
   const shareData = {
-    title: `${wishlist.title} — the christmas list`,
+    title: `${wishlist.title} — the fuckfest`,
     text: `check out my christmas wishlist: ${wishlist.title}`,
     url,
   };
