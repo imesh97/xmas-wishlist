@@ -10,6 +10,8 @@ import { ProfileModal } from "@/components/layout/profile-modal";
 import { Footer } from "@/components/layout/footer";
 import { Suspense } from "react";
 
+import { Analytics } from "@vercel/analytics/next";
+
 const display = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
@@ -73,6 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Footer />
         </TooltipProvider>
         <Toaster richColors position="bottom-center" />
+        <Analytics />
       </body>
     </html>
   );
