@@ -98,7 +98,7 @@ export const useMusicStore = create<MusicState>((set, get) => ({
   tracks: PLAYLIST,
   currentIndex: 0,
   isPlaying: false,
-  volume: 0.5,
+  volume: 1.0,
   error: null,
 
   play: async () => {
