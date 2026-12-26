@@ -34,8 +34,8 @@ export function Hero() {
       <div className="mx-auto w-full max-w-6xl px-8 py-16 sm:px-10 lg:px-12">
         <div className="max-w-xl">
           {/* Original creative headline */}
-          <h1 className="text-cream font-mono text-center text-2xl leading-[1.08] tracking-tight drop-shadow-[0_4px_24px_rgba(0,0,0,0.65)] sm:text-left sm:text-3xl">
-            this is a fuckfest.
+          <h1 className="text-black font-mono text-center text-2xl leading-[1.08] tracking-tight drop-shadow-[0_4px_24px_rgba(0,0,0,0.65)] sm:text-left sm:text-3xl">
+            <span className="bg-gold">this is a fuckfest.</span>
           </h1>
         </div>
       </div>
