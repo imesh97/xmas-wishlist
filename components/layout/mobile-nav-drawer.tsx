@@ -150,7 +150,7 @@ export function MobileNavDrawer() {
                 "w-full bg-berry hover:bg-berry-dark text-snow font-medium",
               )}
             >
-              Join
+              Join the fuckfest
             </Link>
           )}
         </div>

@@ -52,7 +52,7 @@ export function WishlistDetailView({ wishlist, items, ownerId, owner }: Props) {
             <div className="min-w-0">
               <div className="flex items-center gap-2 text-gold-light text-xs uppercase tracking-[0.2em] mb-2">
                 <ClipboardList className="h-3.5 w-3.5" />
-                Wishlist
+                wishlist
               </div>
               <h1 className="font-display text-2xl sm:text-4xl text-snow leading-tight break-words">
                 {wishlist.title}

@@ -36,7 +36,7 @@ function getAudio(
     audio.addEventListener("pause", () => set({ isPlaying: false }));
     audio.addEventListener("ended", () => set({ isPlaying: false }));
     audio.addEventListener("error", () => {
-      set({ isPlaying: false, error: "Could not load audio track" });
+      set({ isPlaying: false, error: "could not load audio track" });
     });
   }
 
@@ -57,7 +57,7 @@ export const useMusicStore = create<MusicState>((set, get) => ({
     } catch (err) {
       set({
         isPlaying: false,
-        error: err instanceof Error ? err.message : "Playback blocked",
+        error: err instanceof Error ? err.message : "playback blocked",
       });
     }
   },

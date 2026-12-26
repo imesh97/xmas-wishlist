@@ -28,8 +28,8 @@ const mono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "the christmas wishlist",
-    template: "%s | the christmas wishlist",
+    default: "SUGADADDYXXX",
+    template: "%s | SUGADADDYXXX",
   },
   description: "share your christmas wishlist. for the fuckfest.",
 };
