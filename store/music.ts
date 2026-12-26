@@ -15,6 +15,14 @@ export type Track = {
 // Customize your playlist here
 export const PLAYLIST: Track[] = [
   {
+    id: "all-red",
+    title: "ALL RED",
+    artist: "Playboi Carti",
+    src: "/assets/MUSIC/ALLRED.mp3",
+    album: "Single",
+    duration: "2:28",
+  },
+  {
     id: "laugh-now",
     title: "Laugh Now, Cry Later",
     artist: "Drake, Lil Durk",
